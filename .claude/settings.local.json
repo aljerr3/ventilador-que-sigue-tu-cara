@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --version)",
+      "Bash(where:*)",
+      "Bash(dir /b \"%USERPROFILE%\\\\anaconda3\\\\python.exe\")",
+      "Bash(\"%USERPROFILE%\\\\anaconda3\\\\python.exe\" --version)",
+      "Bash(C:/Users/aljer/anaconda3/python.exe --version)",
+      "Bash(C:/Users/aljer/anaconda3/python.exe -m pip install:*)",
+      "Bash(/c/Python39/python.exe -m pip install:*)",
+      "Bash(C:/Users/aljer/AppData/Roaming/Python/Python39/Scripts/pio.exe run)",
+      "Bash(C:/Users/aljer/AppData/Roaming/Python/Python39/Scripts/pio.exe run -t upload)",
+      "Bash(C:/Users/aljer/AppData/Roaming/Python/Python39/Scripts/pio.exe device monitor:*)",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(C:/Users/aljer/AppData/Roaming/Python/Python39/Scripts/pio.exe device list)",
+      "Bash(# Copiar esptool que ya descargamos antes cp \"\"C:/Users/aljer/Downloads/esptool-win.zip\"\" \"\"C:/Users/aljer/Downloads/\"\" cd \"\"C:/Users/aljer/AppData/Local/Arduino15/packages/esp32/tools/esptool_py/4.2.1\"\" unzip -o \"\"C:/Users/aljer/Downloads/esptool-win.zip\"\" 2>&1)",
+      "Bash(unzip:*)",
+      "Bash(ls:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
